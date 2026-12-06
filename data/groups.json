@@ -1,5 +1,23 @@
 [
   {
+    "id": "generative-ai-video-virtual-production-hub-reddit-13",
+    "title": "r/MachineLearning Video Generative Models",
+    "platform": "Reddit",
+    "category": "Machine Learning",
+    "memberCount": "2,900,000+ members",
+    "description": "Premier forum for diffusion model research papers, spatio-temporal attention architectures, and benchmark debates.",
+    "joinUrl": "https://www.reddit.com/r/MachineLearning/",
+    "tags": [
+      "machine-learning",
+      "diffusion-papers",
+      "reddit"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-06"
+  },
+  {
     "id": "generative-ai-video-virtual-production-hub-forum-12",
     "title": "Kaggle Vision & Diffusion Research Forum",
     "platform": "Forum",
@@ -15,7 +33,7 @@
     ],
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-02"
   },
   {
@@ -377,23 +395,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "id": "generative-ai-video-virtual-production-hub-reddit-13",
-    "title": "r/MachineLearning Video Generative Models",
-    "platform": "Reddit",
-    "category": "Machine Learning",
-    "memberCount": "2,900,000+ members",
-    "description": "Premier forum for diffusion model research papers, spatio-temporal attention architectures, and benchmark debates.",
-    "joinUrl": "https://www.reddit.com/r/MachineLearning/",
-    "tags": [
-      "machine-learning",
-      "diffusion-papers",
-      "reddit"
-    ],
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "id": "generative-ai-video-virtual-production-hub-reddit-14",
