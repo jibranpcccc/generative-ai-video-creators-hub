@@ -1,5 +1,24 @@
 [
   {
+    "id": "generative-ai-video-virtual-production-hub-reddit-15",
+    "title": "r/ChatGPT Creative Direction & Scripts",
+    "platform": "Reddit",
+    "category": "ChatGPT",
+    "memberCount": "6,500,000+ members",
+    "description": "Prompting ChatGPT to act as a creative director, generate shot lists, camera directions, and dialogue.",
+    "joinUrl": "https://www.reddit.com/r/ChatGPT/",
+    "tags": [
+      "chatgpt",
+      "director",
+      "scripts",
+      "reddit"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-08"
+  },
+  {
     "id": "generative-ai-video-virtual-production-hub-reddit-14",
     "title": "r/LocalLLaMA Multimodal & Vision LLMs",
     "platform": "Reddit",
@@ -15,7 +34,7 @@
     ],
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-07"
   },
   {
@@ -414,24 +433,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "id": "generative-ai-video-virtual-production-hub-reddit-15",
-    "title": "r/ChatGPT Creative Direction & Scripts",
-    "platform": "Reddit",
-    "category": "ChatGPT",
-    "memberCount": "6,500,000+ members",
-    "description": "Prompting ChatGPT to act as a creative director, generate shot lists, camera directions, and dialogue.",
-    "joinUrl": "https://www.reddit.com/r/ChatGPT/",
-    "tags": [
-      "chatgpt",
-      "director",
-      "scripts",
-      "reddit"
-    ],
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "id": "generative-ai-video-virtual-production-hub-reddit-16",
