@@ -1,5 +1,24 @@
 [
   {
+    "id": "generative-ai-video-virtual-production-hub-telegram-17",
+    "title": "AI Insights & Video Model Feed",
+    "platform": "Telegram",
+    "category": "AI News",
+    "memberCount": "55,000+ members",
+    "description": "Real-time updates on text-to-video AI model releases, Hugging Face demo spaces, and parameter releases.",
+    "joinUrl": "https://t.me/ai_insights",
+    "tags": [
+      "telegram",
+      "ai-video",
+      "releases",
+      "news"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-10"
+  },
+  {
     "id": "generative-ai-video-virtual-production-hub-reddit-16",
     "title": "r/ClaudeAI Storyboards & Scenario Prompts",
     "platform": "Reddit",
@@ -15,7 +34,7 @@
     ],
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-09"
   },
   {
@@ -452,24 +471,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "id": "generative-ai-video-virtual-production-hub-telegram-17",
-    "title": "AI Insights & Video Model Feed",
-    "platform": "Telegram",
-    "category": "AI News",
-    "memberCount": "55,000+ members",
-    "description": "Real-time updates on text-to-video AI model releases, Hugging Face demo spaces, and parameter releases.",
-    "joinUrl": "https://t.me/ai_insights",
-    "tags": [
-      "telegram",
-      "ai-video",
-      "releases",
-      "news"
-    ],
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "id": "generative-ai-video-virtual-production-hub-telegram-18",
