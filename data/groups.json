@@ -1,5 +1,24 @@
 [
   {
+    "id": "generative-ai-video-virtual-production-hub-reddit-23",
+    "title": "r/gamedev Procedural & Generative Art",
+    "platform": "Reddit",
+    "category": "Game Dev",
+    "memberCount": "1,450,000+ members",
+    "description": "Real-time cinematic shaders, procedural generation, virtual production in Unreal Engine, and assets.",
+    "joinUrl": "https://www.reddit.com/r/gamedev/",
+    "tags": [
+      "gamedev",
+      "virtual-production",
+      "shaders",
+      "reddit"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-28"
+  },
+  {
     "id": "generative-ai-video-virtual-production-hub-forum-22",
     "title": "Blender Artists Community Forum",
     "platform": "Forum",
@@ -14,7 +33,7 @@
     ],
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-26"
   },
   {
@@ -565,24 +584,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "id": "generative-ai-video-virtual-production-hub-reddit-23",
-    "title": "r/gamedev Procedural & Generative Art",
-    "platform": "Reddit",
-    "category": "Game Dev",
-    "memberCount": "1,450,000+ members",
-    "description": "Real-time cinematic shaders, procedural generation, virtual production in Unreal Engine, and assets.",
-    "joinUrl": "https://www.reddit.com/r/gamedev/",
-    "tags": [
-      "gamedev",
-      "virtual-production",
-      "shaders",
-      "reddit"
-    ],
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "id": "generative-ai-video-virtual-production-hub-discord-24",
