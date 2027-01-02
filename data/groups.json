@@ -1,5 +1,23 @@
 [
   {
+    "id": "generative-ai-video-virtual-production-hub-discord-26",
+    "title": "Python Automation for Diffusion Discord",
+    "platform": "Discord",
+    "category": "Python",
+    "memberCount": "430,000+ members",
+    "description": "Scripting automated batch video generation pipelines, PyTorch tensor processing, and FFmpeg stitching.",
+    "joinUrl": "https://discord.gg/python",
+    "tags": [
+      "python",
+      "ffmpeg",
+      "discord"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2027-01-02"
+  },
+  {
     "id": "generative-ai-video-virtual-production-hub-telegram-25",
     "title": "Indie Game & Art Telegram Channel",
     "platform": "Telegram",
@@ -14,7 +32,7 @@
     ],
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-31"
   },
   {
@@ -620,23 +638,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "id": "generative-ai-video-virtual-production-hub-discord-26",
-    "title": "Python Automation for Diffusion Discord",
-    "platform": "Discord",
-    "category": "Python",
-    "memberCount": "430,000+ members",
-    "description": "Scripting automated batch video generation pipelines, PyTorch tensor processing, and FFmpeg stitching.",
-    "joinUrl": "https://discord.gg/python",
-    "tags": [
-      "python",
-      "ffmpeg",
-      "discord"
-    ],
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "id": "generative-ai-video-virtual-production-hub-telegram-27",
